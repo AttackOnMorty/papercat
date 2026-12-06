@@ -1,0 +1,14 @@
+@font-face { font-family: Kevin; src: url(KevinSans-Regular.ttf); }
+@font-face { font-family: Kevin; src: url(KevinSans-Bold.ttf); font-weight: 700; }
+:root { --ink: #2A2420; --pencil: #6B6660; --marker: #DF6B3C; }
+body { margin: 0; background: #F8F5EE url(paper.jpg); background-size: 510px auto; color: var(--ink);
+  font: 18px/1.7 Kevin, "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 48px 16px 80px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+header img { width: 64px; height: 64px; }
+h1 { font-size: 34px; margin: 0; line-height: 1.2; }
+h2 { font-size: 22px; margin: 36px 0 4px; display: inline-block; border-bottom: 3px solid var(--marker); line-height: 1.3; }
+p, li { color: var(--ink); }
+.muted { color: var(--pencil); font-size: 15px; }
+a { color: var(--marker); }
+hr { border: 0; border-top: 1px dashed #c9c1b3; margin: 48px 0; }
